@@ -1,0 +1,6 @@
+{
+  "name": "Nexora Digital Studio",
+  "description": "Nexora Digital Studio — Web development, mobile apps, software engineering, UI/UX design, technical SEO, and performance optimization agency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
